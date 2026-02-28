@@ -1,0 +1,684 @@
+fileFormatVersion: 2
+guid: 3adf34f4f9c7cb44c8e7dfbf17439e41
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Animaciones en sprites de fuego, humo y agua_0
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 684
+        width: 158
+        height: 340
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2ff68dba4262fb489de0824440cfeef
+      internalID: -1983025964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Animaciones en sprites de fuego, humo y agua_1
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 684
+        width: 175
+        height: 340
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 853833b3e0fae6e4d8ebb0e6312d73b4
+      internalID: 630179908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Animaciones en sprites de fuego, humo y agua_2
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 683
+        width: 173
+        height: 341
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c553c09185af2945b63c4aa1f4f7eb6
+      internalID: -1589119680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Animaciones en sprites de fuego, humo y agua_3
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 684
+        width: 174
+        height: 339
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95593a3062ce3a04f96e408dd2a55c34
+      internalID: 1352373205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Animaciones en sprites de fuego, humo y agua_4
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 681
+        width: 173
+        height: 343
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8357b2f59886cff4dbba39f50b1da18a
+      internalID: 1889685776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Animaciones en sprites de fuego, humo y agua_5
+      rect:
+        serializedVersion: 2
+        x: 1003
+        y: 682
+        width: 175
+        height: 342
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 26d999881d533d145a44c25d431ad36f
+      internalID: -879957066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Animaciones en sprites de fuego, humo y agua_6
+      rect:
+        serializedVersion: 2
+        x: 1177
+        y: 684
+        width: 171
+        height: 340
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad41cfc4513cf094cb8749e2413d983d
+      internalID: 960886191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Animaciones en sprites de fuego, humo y agua_7
+      rect:
+        serializedVersion: 2
+        x: 1366
+        y: 684
+        width: 157
+        height: 340
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae5fa21c2f7462c4182ca462cc4f530a
+      internalID: 197853009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Animaciones en sprites de fuego, humo y agua_8
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 344
+        width: 149
+        height: 339
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f2d8a4ec1ff6cb46a1fd62f8cee5dd9
+      internalID: 157657825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Animaciones en sprites de fuego, humo y agua_9
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 343
+        width: 147
+        height: 339
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 89571285d7066034488443b59d98394d
+      internalID: -241700584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Animaciones en sprites de fuego, humo y agua_10
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 341
+        width: 148
+        height: 342
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c55eb04b153a52947a364f4938eb3118
+      internalID: 460135013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Animaciones en sprites de fuego, humo y agua_11
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 344
+        width: 161
+        height: 340
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 776c0ab97e3dc674f8e59b340b357b63
+      internalID: -1038092953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Animaciones en sprites de fuego, humo y agua_12
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 342
+        width: 149
+        height: 343
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 74ac1844c7799b142b8d4dc5f7f7d314
+      internalID: 1786615946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Animaciones en sprites de fuego, humo y agua_13
+      rect:
+        serializedVersion: 2
+        x: 1013
+        y: 346
+        width: 147
+        height: 337
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce10eb0ad9469874ba04cc68d1bc2290
+      internalID: -2075225069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Animaciones en sprites de fuego, humo y agua_14
+      rect:
+        serializedVersion: 2
+        x: 1194
+        y: 342
+        width: 145
+        height: 341
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6c0d1daecf53f84ea32d06724202271
+      internalID: -1790205127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Animaciones en sprites de fuego, humo y agua_15
+      rect:
+        serializedVersion: 2
+        x: 1366
+        y: 342
+        width: 148
+        height: 341
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 788806f6feda70a4b8a774b1188cd198
+      internalID: -1104956190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Animaciones en sprites de fuego, humo y agua_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1
+        width: 192
+        height: 341
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 295d4c9057dd19d4088cbbb92c0d183a
+      internalID: -1960261323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Animaciones en sprites de fuego, humo y agua_17
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 0
+        width: 212
+        height: 342
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 674366c4caefe4c48b04776915581781
+      internalID: -562996165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Animaciones en sprites de fuego, humo y agua_18
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 1
+        width: 212
+        height: 340
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5cfa1be59f4a5747b841e68586576cc
+      internalID: -238292428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Animaciones en sprites de fuego, humo y agua_19
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 2
+        width: 230
+        height: 339
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cabde987591e31f48b609ecef9e94988
+      internalID: -1437422506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Animaciones en sprites de fuego, humo y agua_20
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1
+        width: 192
+        height: 341
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55a82de4ae9ab874a94291aa525dd024
+      internalID: -405459196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Animaciones en sprites de fuego, humo y agua_21
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 2
+        width: 222
+        height: 339
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d66311f9669a024c97a81d4f9363047
+      internalID: 1319705937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Animaciones en sprites de fuego, humo y agua_22
+      rect:
+        serializedVersion: 2
+        x: 1174
+        y: 0
+        width: 241
+        height: 341
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c277975f391fa8e4f9a1c5dae42ba1c0
+      internalID: 142662530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Animaciones en sprites de fuego, humo y agua_23
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 1
+        width: 192
+        height: 341
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 82a0435e9949a3140b645d03a395f60d
+      internalID: -99681741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: f78dfec5cb386454a8cec7dc4a90447c
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":8.0,"y":3.0},"gridSpriteSize":{"x":192.0,"y":341.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Animaciones en sprites de fuego, humo y agua_0: -1983025964
+      Animaciones en sprites de fuego, humo y agua_1: 630179908
+      Animaciones en sprites de fuego, humo y agua_10: 460135013
+      Animaciones en sprites de fuego, humo y agua_11: -1038092953
+      Animaciones en sprites de fuego, humo y agua_12: 1786615946
+      Animaciones en sprites de fuego, humo y agua_13: -2075225069
+      Animaciones en sprites de fuego, humo y agua_14: -1790205127
+      Animaciones en sprites de fuego, humo y agua_15: -1104956190
+      Animaciones en sprites de fuego, humo y agua_16: -1960261323
+      Animaciones en sprites de fuego, humo y agua_17: -562996165
+      Animaciones en sprites de fuego, humo y agua_18: -238292428
+      Animaciones en sprites de fuego, humo y agua_19: -1437422506
+      Animaciones en sprites de fuego, humo y agua_2: -1589119680
+      Animaciones en sprites de fuego, humo y agua_20: -405459196
+      Animaciones en sprites de fuego, humo y agua_21: 1319705937
+      Animaciones en sprites de fuego, humo y agua_22: 142662530
+      Animaciones en sprites de fuego, humo y agua_23: -99681741
+      Animaciones en sprites de fuego, humo y agua_3: 1352373205
+      Animaciones en sprites de fuego, humo y agua_4: 1889685776
+      Animaciones en sprites de fuego, humo y agua_5: -879957066
+      Animaciones en sprites de fuego, humo y agua_6: 960886191
+      Animaciones en sprites de fuego, humo y agua_7: 197853009
+      Animaciones en sprites de fuego, humo y agua_8: 157657825
+      Animaciones en sprites de fuego, humo y agua_9: -241700584
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
